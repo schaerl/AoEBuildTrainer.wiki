@@ -1,0 +1,8 @@
+This app provides the user with the possibility to create build orders for Age Of Empires 2 and then learn them on the go by recreating them in the app.
+
+The user should be able to have a list of multiple build orders from which he can select one to practice. This would lead to a new screen on which they can tap icons according to the action they want to take; usually this will probably be creating a new villager and assigning them to a resource. This feature is absolutely critical. Possible extensions include the ability to reassign villagers later on (e.g. from sheep to wood), train troops, build buildings and/or research technologies.  
+When the user has finished inputting the build order as he recalls it he can submit it for checking, upon which the app will go to a results screen where the answer is compared to the actual build order. A possible variation is to have a setting which enables giving an error immediately upon making a mistake.
+
+Creating a build order would use a similar GUI. First a user would name the build order and set possible future options (maybe an "advanced" flag for allowing buildings, just an idea). Then, he would assemble his build order. When he is done, he can save it. It is then added to the list of available practice build orders. A possible future feature would be to import build orders from [buildorderguide.com](buildorderguide.com)/[aoecompanion.com](aoecompanion.com)/... via web scraping (obviously depends on legality -> ask at pages) or have a sharing possibilty via share codes (similar to Hearthstone's deck share codes).
+
+A user should also be able to edit and delete his build orders.
